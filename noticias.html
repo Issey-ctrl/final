@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Cakes — Noticias ✨</title>
+    <link rel="icon" type="image/jpeg" href="imagenes/icon.jpeg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="bg-crema-suave d-flex flex-column min-vh-100">
+
+   
+    <nav class="navbar navbar-expand-lg navbar-kawaii sticky-top">
+        <div class="container-fluid px-3 px-lg-4">
+            <a class="navbar-brand fw-bold d-flex align-items-center text-rosa-oscuro" href="index.html">
+                <img src="imagenes/icon.jpeg" alt="logo Sweet Cakes" width="35" height="35" class="rounded-circle me-2 object-fit-cover">
+                Sweet Cakes
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link text-rosa-medio" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-rosa-medio" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-rosa-medio" href="tienda.html">Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-rosa-medio" href="contactos.html">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-rosa-medio" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold text-rosa-oscuro" aria-current="page" href="noticias.html">
+                            <i class="bi bi-megaphone-fill me-1"></i>Noticias
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+    <main class="container my-5">
+
+        <div class="text-center mb-5">
+            <h1 class="fw-bold text-rosa-oscuro">📢 NOVEDADES Y ANUNCIOS 📢</h1>
+            <p class="text-muted">Mantente informado sobre talleres, estado de envíos y comunicados de nuestra pastelería ♡</p>
+        </div>
+
+        <div class="row g-4">
+
+            
+            <div class="col-12 col-lg-7">
+                <h4 class="fw-bold text-rosa-oscuro mb-3">Alertas Categorizadas</h4>
+
+                
+                <ul class="nav nav-tabs mb-3 flex-wrap" id="alertasTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active fw-semibold text-rosa-oscuro small" id="todas-tab" data-bs-toggle="tab" data-bs-target="#todas" type="button" role="tab" aria-controls="todas" aria-selected="true">
+                            <i class="bi bi-list-ul me-1"></i> Todas (3)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link fw-semibold text-success small" id="exito-tab" data-bs-toggle="tab" data-bs-target="#exito" type="button" role="tab" aria-controls="exito" aria-selected="false">
+                            <i class="bi bi-check-circle-fill me-1"></i> Éxito (1)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link fw-semibold text-danger small" id="critico-tab" data-bs-toggle="tab" data-bs-target="#critico" type="button" role="tab" aria-controls="critico" aria-selected="false">
+                            <i class="bi bi-exclamation-triangle-fill me-1"></i> Crítico (1)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link fw-semibold text-warning small" id="aviso-tab" data-bs-toggle="tab" data-bs-target="#aviso" type="button" role="tab" aria-controls="aviso" aria-selected="false">
+                            <i class="bi bi-info-circle-fill me-1"></i> Aviso (1)
+                        </button>
+                    </li>
+                </ul>
+
+                
+                <div class="card card-kawaii p-4">
+                    <div class="tab-content" id="alertasTabsContent">
+
+                       
+                        <div class="tab-pane fade show active" id="todas" role="tabpanel" aria-labelledby="todas-tab">
+                            <h6 class="fw-bold text-rosa-oscuro mb-3">Registro Completo de Avisos</h6>
+                            <div class="alert alert-success rounded-4 small mb-3" role="alert">
+                                <strong>[Éxito]</strong> Nueva hornada especial de cupcakes de temporada ya disponible en tienda y pedidos online.
+                            </div>
+                            <div class="alert alert-danger rounded-4 small mb-3" role="alert">
+                                <strong>[Crítico]</strong> Retraso temporal en los envíos a distritos lejanos por tráfico. Trabajamos para entregarte a tiempo.
+                            </div>
+                            <div class="alert alert-warning rounded-4 small mb-0" role="alert">
+                                <strong>[Aviso]</strong> El formulario de reservas estará en mantenimiento este domingo por la mañana.
+                            </div>
+                        </div>
+
+                        
+                        <div class="tab-pane fade" id="exito" role="tabpanel" aria-labelledby="exito-tab">
+                            <h6 class="fw-bold text-rosa-oscuro mb-3">Avisos de Éxito</h6>
+                            <div class="alert alert-success rounded-4 small mb-0" role="alert">
+                                <strong>[Éxito]</strong> Nueva hornada especial de cupcakes de temporada ya disponible en tienda y pedidos online.
+                            </div>
+                        </div>
+
+                        
+                        <div class="tab-pane fade" id="critico" role="tabpanel" aria-labelledby="critico-tab">
+                            <h6 class="fw-bold text-rosa-oscuro mb-3">Avisos Críticos</h6>
+                            <div class="alert alert-danger rounded-4 small mb-0" role="alert">
+                                <strong>[Crítico]</strong> Retraso temporal en los envíos a distritos lejanos por tráfico. Trabajamos para entregarte a tiempo.
+                            </div>
+                        </div>
+
+                       
+                        <div class="tab-pane fade" id="aviso" role="tabpanel" aria-labelledby="aviso-tab">
+                            <h6 class="fw-bold text-rosa-oscuro mb-3">Avisos Generales</h6>
+                            <div class="alert alert-warning rounded-4 small mb-0" role="alert">
+                                <strong>[Aviso]</strong> El formulario de reservas estará en mantenimiento este domingo por la mañana.
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-12 col-lg-5">
+                <h4 class="fw-bold text-rosa-oscuro mb-3">Novedades Frecuentes</h4>
+
+                <div class="accordion shadow-sm rounded-4 overflow-hidden" id="acordeonNoticias">
+                    
+                    <div class="accordion-item border-0 border-bottom">
+                        <h2 class="accordion-header" id="headingOne">
+                            <button class="accordion-button fw-semibold text-rosa-oscuro" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                ¿Cuándo es el próximo taller de decoración?
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#acordeonNoticias">
+                            <div class="accordion-body small text-muted">
+                                Nuestro próximo taller presencial de decoración kawaii será el <strong>20 de Diciembre</strong> en el local principal. Escríbenos desde Contacto para inscribirte.
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="accordion-item border-0 border-bottom">
+                        <h2 class="accordion-header" id="headingTwo">
+                            <button class="accordion-button collapsed fw-semibold text-rosa-oscuro" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                ¿Cómo reporto un problema con mi pedido?
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#acordeonNoticias">
+                            <div class="accordion-body small text-muted">
+                                Puedes enviarnos un mensaje directo desde la página de <strong>Contacto</strong> indicando tu número de pedido y te responderemos en menos de 24 horas.
+                            </div>
+                        </div>
+                    </div>
+
+                   
+                    <div class="accordion-item border-0">
+                        <h2 class="accordion-header" id="headingThree">
+                            <button class="accordion-button collapsed fw-semibold text-rosa-oscuro" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                ¿Hay promociones por fin de año?
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#acordeonNoticias">
+                            <div class="accordion-body small text-muted">
+                                ¡Sí! Tenemos la <strong>Cajita Merienda</strong> en tamaños Personal, Dúo y Familiar con un 10% de descuento reservando con 48 horas de anticipación.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    
+    <footer class="footer-kawaii py-3 mt-auto text-center">
+        <div class="container">
+            <span class="small fw-semibold text-rosa-oscuro">
+                Sweet Cakes — Pasión por los postres bonitos ♡
+            </span>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>
